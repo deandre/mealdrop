@@ -2752,7 +2752,7 @@ __metadata:
     react-redux: "npm:^9.3.0"
     react-router-dom: "npm:^7.18.2"
     storybook: "npm:^11.0.3"
-    storybook-addon-externalsss: "file:vendor/storybook-addon-externalsss-0.4.0-sb11.tgz"
+    storybook-addon-externalsss: "npm:^0.4.1"
     storybook-addon-test-codegen: "npm:^4.1.0"
     styled-components: "npm:^6.4.4"
     stylis: "npm:^4.4.0"
@@ -4774,12 +4774,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"storybook-addon-externalsss@file:vendor/storybook-addon-externalsss-0.4.0-sb11.tgz::locator=course-app%40workspace%3A.":
-  version: 0.4.0
-  resolution: "storybook-addon-externalsss@file:vendor/storybook-addon-externalsss-0.4.0-sb11.tgz#vendor/storybook-addon-externalsss-0.4.0-sb11.tgz::hash=2625ef&locator=course-app%40workspace%3A."
+"storybook-addon-externalsss@npm:^0.4.1":
+  version: 0.4.1
+  resolution: "storybook-addon-externalsss@npm:0.4.1"
   peerDependencies:
     storybook: ^9.0.0 || ^10.0.0 || ^11.0.0
-  checksum: 10c0/8f0c09ec8b1814f03df2afaff076cd4db86f0b48a9ebf2872f4fd6615dd63705a291b320d2b3f43a649f652beca6d20d6c7c828dec723db32e01f99d0671ded5
+  checksum: 10c0/24208cf709157be79aaee9643e884ac8c058865767fd7b7bc9152ce1aa3450c7a197c851b562273bce8a931f20fda59933fdc74a4839cd2c84ccf615e8cd8bfc
   languageName: node
   linkType: hard
 
