@@ -1,4 +1,4 @@
-import { StorybookConfig } from '@storybook/react-vite'
+import type { StorybookConfig } from '@storybook/react-vite'
 
 const config: StorybookConfig = {
   stories: [
@@ -18,16 +18,10 @@ const config: StorybookConfig = {
     '@storybook/addon-mcp',
     'msw-storybook-addon',
   ],
-  typescript: {
-    reactDocgen: 'react-docgen',
-  },
   staticDirs: ['../public'],
   framework: '@storybook/react-vite',
   features: {
     experimentalCodeExamples: true,
-    // eslint-disable-next-line @typescript-eslint/ban-ts-comment
-    // @ts-ignore this exists just doesn't have types
-    experimentalReview: true,
   },
 }
 export default config
